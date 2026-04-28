@@ -1,0 +1,17 @@
+{
+  "name": "kinde-nextjs-pages-router",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@kinde-oss/kinde-auth-nextjs": "^2.12.1",
+    "next": "16.1.4",
+    "react": "latest",
+    "react-dom": "latest"
+  }
+}
